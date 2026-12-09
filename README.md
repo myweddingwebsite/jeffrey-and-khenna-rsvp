@@ -1,6 +1,6 @@
 # Jeffrey & Khenna — Wedding RSVP (Vercel + Neon)
 
-Blue poppy invitation · French Blue & Butter Yellow · **January 7, 2027** · RSVP deadline **December 30, 2026**
+French Blue & Butter Yellow · **January 7, 2027** · RSVP deadline **December 30, 2026**
 Made by Love, Anne (@loveanne.ph) & Nexcellent Solutions.
 
 | Page | URL |
